@@ -28,28 +28,28 @@
 ##### Sematic/Structural Elements
 |Tag|Description|
 |--|--|
-|<article>|Defines an article in a document|
-|<aside>|Defines content aside from the page content|
-|<bdi>|Isolates a part of text that might be formatted in a different direction from other text outside it|
-|<details>|Defines additional details that the user can view or hide|
-|<dialog>|Defines a dialog box or window|
-|<figcaption>|Defines a caption for a &lt;figure&gt; element|
-|<figure>|Defines self-contained content|
-|<footer>|Defines a footer for a document or section|
-|<header>|Defines a header for a document or section|
-|<main>|Defines the main content of a document|
-|<mark&gt;	Defines marked/highlighted text|
-|<menuitem>|Defines a command/menu item that the user can invoke from a popup menu|
-|<meter>|Defines a scalar measurement within a known range (a gauge)|
-|<nav>|Defines navigation links|
-|<progress>|Represents the progress of a task|
-|<rp>|Defines what to show in browsers that do not support ruby annotations|
-|<rt>|Defines an explanation/pronunciation of characters (for East Asian typography)|
-|<ruby>|Defines a ruby annotation (for East Asian typography)|
-|<section>|Defines a section in a document|
-|<summary>|Defines a visible heading for a &lt;details&gt; element|
-|<time>|Defines a date/time|
-|<wbr>|Defines a possible line-break|
+|&lt;article&gt;|Defines an article in a document|
+|&lt;aside&gt;|Defines content aside from the page content|
+|&lt;bdi&gt;|Isolates a part of text that might be formatted in a different direction from other text outside it|
+|&lt;details&gt;|Defines additional details that the user can view or hide|
+|&lt;dialog&gt;|Defines a dialog box or window|
+|&lt;figcaption&gt;|Defines a caption for a &lt;figure&gt; element|
+|&lt;figure&gt;|Defines self-contained content|
+|&lt;footer&gt;|Defines a footer for a document or section|
+|&lt;header&gt;|Defines a header for a document or section|
+|&lt;main&gt;|Defines the main content of a document|
+|&lt;mark&gt;	Defines marked/highlighted text|
+|&lt;menuitem&gt;|Defines a command/menu item that the user can invoke from a popup menu|
+|&lt;meter&gt;|Defines a scalar measurement within a known range (a gauge)|
+|&lt;nav&gt;|Defines navigation links|
+|&lt;progress&gt;|Represents the progress of a task|
+|&lt;rp&gt;|Defines what to show in browsers that do not support ruby annotations|
+|&lt;rt&gt;|Defines an explanation/pronunciation of characters (for East Asian typography)|
+|&lt;ruby&gt;|Defines a ruby annotation (for East Asian typography)|
+|&lt;section&gt;|Defines a section in a document|
+|&lt;summary&gt;|Defines a visible heading for a &lt;details&gt; element|
+|&lt;time&gt;|Defines a date/time|
+|&lt;wbr&gt;|Defines a possible line-break|
 
 
 * eg:

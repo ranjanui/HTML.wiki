@@ -4,24 +4,24 @@
 * Semantics is the study of the meanings of words and phrases in a language
 * Semantic elements = elements with a meaning
 * A semantic element clearly describes its meaning to both the browser and the developer
-* For examples - Non-semantic elements: <div> and <span> - Tells nothing about its content.
+* For examples - Non-semantic elements: &lt;div&gt; and &lt;span&gt; - Tells nothing about its content.
 * example of semantic element:
 ```
-<h1> - <h6>
-<p>
-<article> - specifies independent, self-contained content
-<aside> - like a sidebar
-<details> - additional details that the user can view or hide
-<summary> - Visible section of details
-<figcaption> - caption for a <figure> element
-<figure> - for diagram photos, illustration etc.
-<footer> - specifies a footer for a document or section
-<header> - specifies a header for a document or section.
-<main> - main content of a document
-<mark> - highlighted text
-<nav> - defines a set of navigation links
-<section> - grouping of content, typically with a heading
-<time> - human readable date and time
+&lt;h1&gt; - &lt;h6&gt;
+&lt;p&gt;
+&lt;article&gt; - specifies independent, self-contained content
+&lt;aside&gt; - like a sidebar
+&lt;details&gt; - additional details that the user can view or hide
+&lt;summary&gt; - Visible section of details
+&lt;figcaption&gt; - caption for a &lt;figure&gt; element
+&lt;figure&gt; - for diagram photos, illustration etc.
+&lt;footer&gt; - specifies a footer for a document or section
+&lt;header&gt; - specifies a header for a document or section.
+&lt;main&gt; - main content of a document
+&lt;mark&gt; - highlighted text
+&lt;nav&gt; - defines a set of navigation links
+&lt;section&gt; - grouping of content, typically with a heading
+&lt;time&gt; - human readable date and time
 ```
 
 #### Name some new tags introduces in HTML5
@@ -33,12 +33,12 @@
 |<bdi>|Isolates a part of text that might be formatted in a different direction from other text outside it|
 |<details>|Defines additional details that the user can view or hide|
 |<dialog>|Defines a dialog box or window|
-|<figcaption>|Defines a caption for a <figure> element|
+|<figcaption>|Defines a caption for a &lt;figure&gt; element|
 |<figure>|Defines self-contained content|
 |<footer>|Defines a footer for a document or section|
 |<header>|Defines a header for a document or section|
 |<main>|Defines the main content of a document|
-|<mark>	Defines marked/highlighted text|
+|<mark&gt;	Defines marked/highlighted text|
 |<menuitem>|Defines a command/menu item that the user can invoke from a popup menu|
 |<meter>|Defines a scalar measurement within a known range (a gauge)|
 |<nav>|Defines navigation links|
@@ -47,15 +47,15 @@
 |<rt>|Defines an explanation/pronunciation of characters (for East Asian typography)|
 |<ruby>|Defines a ruby annotation (for East Asian typography)|
 |<section>|Defines a section in a document|
-|<summary>|Defines a visible heading for a <details> element|
+|<summary>|Defines a visible heading for a &lt;details&gt; element|
 |<time>|Defines a date/time|
 |<wbr>|Defines a possible line-break|
 
 
 * eg:
 ```
-<font size="6"><b>This is the page title</b></font> //computer will not understand weather is it a title or not
-<h1>This is the page title</h1> //computer will understand this is a title
+&lt;font size="6"><b&gt;This is the page title</b></font&gt; //computer will not understand weather is it a title or not
+&lt;h1&gt;This is the page title</h1&gt; //computer will understand this is a title
 ```
 * Accessibility : Many visually impaired people rely on speech browsers to read pages back to them. These programs cannot interpret pages very well unless they are clearly explained. In other words semantic code aids accessibility
 * Search engines need to understand what your content is about in order to rank you properly on search engines. Semantic code tends to improve your placement on search engines, as it is easier for the "search engine spiders" to understand.
@@ -149,30 +149,30 @@ new form control - calender, date, time, email, url, search
 6. what embed?
 Ans: integration point for an external application or interactive content, 
 Attribute: height, width, type, src
-eg: <embed type="video/quicktime" src="movie.mov" width="640" height="480">
+eg: &lt;embed type="video/quicktime" src="movie.mov" width="640" height="480">
 
 7. What is iframe?
 Ans: An inline element, represent nested browsing context embeded into another HTML page.
 
-<iframe src="https://mdn-samples.mozilla.org/snippets/html/iframe-simple-contents.html" width="400" height="300">
-  <p>Your browser does not support iframes.</p>
-</iframe>
+&lt;iframe src="https://mdn-samples.mozilla.org/snippets/html/iframe-simple-contents.html" width="400" height="300">
+  &lt;p&gt;Your browser does not support iframes.</p&gt;
+</iframe&gt;
 
 8. what are the media tags other than audio and video?
 Ans: used to embed audio content - 
-<audio controls>
-  <source src="horse.ogg" type="audio/ogg">
-  <source src="horse.mp3" type="audio/mpeg"> 
-   <track kind="captions" src="foo.en.vtt" srclang="en" label="English">
+&lt;audio controls&gt;
+  &lt;source src="horse.ogg" type="audio/ogg">
+  &lt;source src="horse.mp3" type="audio/mpeg"> 
+   &lt;track kind="captions" src="foo.en.vtt" srclang="en" label="English">
     Your browser does not support the audio tag.
-</audio>
+</audio&gt;
 
-<video width="320" height="240" controls>
-  <source src="movie.mp4" type="video/mp4">
-  <source src="movie.ogg" type="video/ogg">
-  <track kind="captions" src="foo.en.vtt" srclang="en" label="English">
+&lt;video width="320" height="240" controls&gt;
+  &lt;source src="movie.mp4" type="video/mp4">
+  &lt;source src="movie.ogg" type="video/ogg">
+  &lt;track kind="captions" src="foo.en.vtt" srclang="en" label="English">
   Your browser does not support the video tag.
-</video>
+</video&gt;
 
 9. SVG vs Canvas?
 Ans:
@@ -183,7 +183,7 @@ SVG
 Pixel-based (canvas is essentially an image element with a drawing API)
 
 Object Model-based (SVG elements are similar to HTML elements)
-Single HTML element similar to <img> in behavior	Multiple graphical elements which become part of the Document Object Model (DOM)
+Single HTML element similar to &lt;img&gt; in behavior	Multiple graphical elements which become part of the Document Object Model (DOM)
 Visual presentation created and modified programmatically through script	Visual presentation created with markup and modified by CSS or programmatically through script
 Event model/user interaction is coarse—at the canvas element only; interactions must be manually programmed from mouse coordinates	Event model/user interaction is object-based at the level of primitive graphic elements—lines, rectangles, paths
 API does not support accessibility; markup-based techniques must be used in addition to canvas	SVG markup and object model directly supports accessibility
@@ -191,40 +191,40 @@ API does not support accessibility; markup-based techniques must be used in addi
 
 10. hat is doctype? Why do u need it?
 Ans:  doctype is an instruction to the browser to inform about the version of html document and how browser should render it.
-<!DOCTYPE html>
-<meta charset="UTF-8">
+<!DOCTYPE html&gt;
+&lt;meta charset="UTF-8">
 
 11. What is the use of data- attribute?
 Ans: allow you to store extra information / data in the DOM. u can write valid html with embedded private data. You can easily access data attribute by using javascript and hence a lot of libraries like knockout uses it.
-<div id="myDiv" data-user="jsDude" data-list-size="5" data-maxage="180"></div>
+&lt;div id="myDiv" data-user="jsDude" data-list-size="5" data-maxage="180"></div&gt;
 
 12. what is BDO element?
 Ans: use to change the direction of html text
-<p><bdo dir="rtl">This text will go right to left.</bdo></p>
+&lt;p><bdo dir="rtl">This text will go right to left.</bdo></p&gt;
 
 13. How can u highlight text in html?
 Ans: using mark element
-<p>Some part of this paragraph is <mark>highlighted</mark> by using mark element.</p>
+&lt;p&gt;Some part of this paragraph is &lt;mark&gt;highlighted</mark&gt; by using mark element.</p&gt;
 
 14. Can u apply css rule to a part of html document?
 Ans: by using "scopped" in the style tag.
-<div>
-<style scoped>
+&lt;div&gt;
+&lt;style scoped&gt;
 h1 {color:red;}
 p {color:blue;}
-</style>
-<h1>This is a heading</h1>
-<p>This is a paragraph.</p>
-</div>
+</style&gt;
+&lt;h1&gt;This is a heading</h1&gt;
+&lt;p&gt;This is a paragraph.</p&gt;
+</div&gt;
 
 15. self closeing tag
 Ans: p, li, td, tr, th, html, body, etc. you don't have to provide end tag. Whenever browser hits a new tag it automatically ends the previous tag. However, you have to be careful to escape it.
-<p>Some text 
-<p>Some more text 
-<ul>
-  <li>A list item 
-  <li>Another list item 
-</ul>
+&lt;p&gt;Some text 
+&lt;p&gt;Some more text 
+&lt;ul&gt;
+  &lt;li&gt;A list item 
+  &lt;li&gt;Another list item 
+</ul&gt;
 
 16. Why you would like to use semantic tag?
 Ans: Search Engine Optimization, accessibility, repurposing, light code.

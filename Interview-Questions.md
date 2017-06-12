@@ -38,7 +38,7 @@
 |&lt;footer&gt;|Defines a footer for a document or section|
 |&lt;header&gt;|Defines a header for a document or section|
 |&lt;main&gt;|Defines the main content of a document|
-|&lt;mark&gt;	Defines marked/highlighted text|
+|&lt;mark&gt;|Defines marked/highlighted text|
 |&lt;menuitem&gt;|Defines a command/menu item that the user can invoke from a popup menu|
 |&lt;meter&gt;|Defines a scalar measurement within a known range (a gauge)|
 |&lt;nav&gt;|Defines navigation links|

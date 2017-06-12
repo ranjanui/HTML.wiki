@@ -1,5 +1,5 @@
 ## Level 1
-##### What is semantic HTML?
+#### What is semantic HTML?
 * Sematic - relating to meaning in language or logic
 * Semantics is the study of the meanings of words and phrases in a language
 * Semantic elements = elements with a meaning
@@ -7,6 +7,8 @@
 * For examples - Non-semantic elements: <div> and <span> - Tells nothing about its content.
 * example of semantic element:
 ```
+<h1> - <h6>
+<p>
 <article> - specifies independent, self-contained content
 <aside> - like a sidebar
 <details> - additional details that the user can view or hide
@@ -22,6 +24,34 @@
 <time> - human readable date and time
 ```
 
+#### Name some new tags introduces in HTML5
+##### Sematic/Structural Elements
+|Tag|Description|
+|--|--|
+|<article>|Defines an article in a document|
+|<aside>|Defines content aside from the page content|
+|<bdi>|Isolates a part of text that might be formatted in a different direction from other text outside it|
+|<details>|Defines additional details that the user can view or hide|
+|<dialog>|Defines a dialog box or window|
+|<figcaption>|Defines a caption for a <figure> element|
+|<figure>|Defines self-contained content|
+|<footer>|Defines a footer for a document or section|
+|<header>|Defines a header for a document or section|
+|<main>|Defines the main content of a document|
+|<mark>	Defines marked/highlighted text|
+|<menuitem>|Defines a command/menu item that the user can invoke from a popup menu|
+|<meter>|Defines a scalar measurement within a known range (a gauge)|
+|<nav>|Defines navigation links|
+|<progress>|Represents the progress of a task|
+|<rp>|Defines what to show in browsers that do not support ruby annotations|
+|<rt>|Defines an explanation/pronunciation of characters (for East Asian typography)|
+|<ruby>|Defines a ruby annotation (for East Asian typography)|
+|<section>|Defines a section in a document|
+|<summary>|Defines a visible heading for a <details> element|
+|<time>|Defines a date/time|
+|<wbr>|Defines a possible line-break|
+
+
 * eg:
 ```
 <font size="6"><b>This is the page title</b></font> //computer will not understand weather is it a title or not
@@ -30,7 +60,7 @@
 * Accessibility : Many visually impaired people rely on speech browsers to read pages back to them. These programs cannot interpret pages very well unless they are clearly explained. In other words semantic code aids accessibility
 * Search engines need to understand what your content is about in order to rank you properly on search engines. Semantic code tends to improve your placement on search engines, as it is easier for the "search engine spiders" to understand.
 
-#### what is html4, xhtml and html5? and what is doctype?
+### what is html4, xhtml and html5? and what is doctype?
 * HTML - Hypertext Markup Language, XHTML - Extensible Hypertext Markup Language
 
 * **html4**
@@ -93,7 +123,7 @@ Registration] - Indicated by either a plus ("+") or minus ("-"). A plus symbol i
 [Language] - This is the "Public Text Language"; the natural language encoding system used in the creation of the referenced object. It is written as an ISO 639 language code (uppercase, two letters.) HTML/XHTML DTDs are usually (always?) written in English ("EN".)
 [URL] - This is the optional explicit URL to the DTD being referenced.
 ```
-##### SGML
+#### SGML
 * Standard Generalized Markup Language
 * 
 
@@ -107,13 +137,6 @@ http://www.tutorialspoint.com/html5/html5_interview_questions.htm
 
 1. What are the various API of HTML5?
 Ans: File API, Geoocation API, History API, Forms API, Network Information API, Vibration API, 
-
-2. 
-Ans: A semantic element clearly describes its meaning to both the browser and the developer.
-
-
-4. New HTML5 Tags in HTML5
-Ans: 
 
 5. What are the new features of HTML5
 Ans: improve support for imbedding graphics - canvas, audio and video

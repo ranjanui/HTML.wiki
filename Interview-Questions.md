@@ -7,21 +7,21 @@
 * For examples - Non-semantic elements: &lt;div&gt; and &lt;span&gt; - Tells nothing about its content.
 * example of semantic element:
 ```
-&lt;h1&gt; - &lt;h6&gt;
-&lt;p&gt;
-&lt;article&gt; - specifies independent, self-contained content
-&lt;aside&gt; - like a sidebar
-&lt;details&gt; - additional details that the user can view or hide
-&lt;summary&gt; - Visible section of details
-&lt;figcaption&gt; - caption for a &lt;figure&gt; element
-&lt;figure&gt; - for diagram photos, illustration etc.
-&lt;footer&gt; - specifies a footer for a document or section
-&lt;header&gt; - specifies a header for a document or section.
-&lt;main&gt; - main content of a document
-&lt;mark&gt; - highlighted text
-&lt;nav&gt; - defines a set of navigation links
-&lt;section&gt; - grouping of content, typically with a heading
-&lt;time&gt; - human readable date and time
+<h1> - <h6>
+<p>
+<article> - specifies independent, self-contained content
+<aside> - like a sidebar
+<details> - additional details that the user can view or hide
+<summary> - Visible section of details
+<figcaption> - caption for a <figure> element
+<figure> - for diagram photos, illustration etc.
+<footer> - specifies a footer for a document or section
+<header> - specifies a header for a document or section.
+<main> - main content of a document
+<mark> - highlighted text
+<nav> - defines a set of navigation links
+<section> - grouping of content, typically with a heading
+<time> - human readable date and time
 ```
 
 #### Name some new tags introduces in HTML5

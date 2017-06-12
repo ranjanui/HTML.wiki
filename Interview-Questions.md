@@ -188,12 +188,6 @@ Visual presentation created and modified programmatically through script	Visual 
 Event model/user interaction is coarse—at the canvas element only; interactions must be manually programmed from mouse coordinates	Event model/user interaction is object-based at the level of primitive graphic elements—lines, rectangles, paths
 API does not support accessibility; markup-based techniques must be used in addition to canvas	SVG markup and object model directly supports accessibility
 
-
-10. hat is doctype? Why do u need it?
-Ans:  doctype is an instruction to the browser to inform about the version of html document and how browser should render it.
-<!DOCTYPE html&gt;
-&lt;meta charset="UTF-8">
-
 11. What is the use of data- attribute?
 Ans: allow you to store extra information / data in the DOM. u can write valid html with embedded private data. You can easily access data attribute by using javascript and hence a lot of libraries like knockout uses it.
 &lt;div id="myDiv" data-user="jsDude" data-list-size="5" data-maxage="180"></div&gt;

@@ -40,4 +40,7 @@ myWorker.onerror = function(err) {
 * import script and libraries in worker file using **importScripts('filename')** eg: importScripts('foo.js')
 
 ## Shared web worker
+* A shared worker is accessible by multiple script, seven if they are being accessed by different windows, iframes or even workers. 
+* In shared worker you have to communicate via a port object— an explicit port is opened that the scripts can use to communicate with the worker.
+* The port connection needs to be started either implicitly by use of the onmessage event handler or explicitly with the start() method before any messages can be posted.
 * 
